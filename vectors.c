@@ -34,24 +34,26 @@ int main() {
     scanf("%d", &vec2.y);
 
     int user_input;
-    printf("Select an operation: 1. Addition\nEnter: ");
-
     struct TwoDimensionVector vec3;
 
     do {
-
+        printf("Select an operation: 1. Addition \t 0. Exit\nEnter: ");
         scanf("%d", &user_input);
 
         switch (user_input) {
+            case 0:
+                printf("Exiting...\n");
+                break;
             case 1:
                 vec3 = TwoDimensionVector_Addition(vec1, vec2);
-                user_input = 0;
                 break;
             default:
-                printf("Invalid operation!\nSelect an operation: 1. Addition \t 0: Exit\nEnter: ");
+                printf("Invalid operation!\n");
         }
 
-        if (user_input < 2) {
+        if (user_input < 2 && user_input != 0) {
+            printf("\nvec1 = (%d, %d)", vec1.x, vec1.y);
+            printf("\nvec2 = (%d, %d)", vec2.x, vec2.y);
             printf("\nResult = (%d, %d)\n", vec3.x, vec3.y);
         }
     } while (user_input != 0);
