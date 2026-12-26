@@ -51,7 +51,7 @@ int main() {
                 printf("Invalid operation!\n");
         }
 
-        if (user_input < 2 && user_input != 0) {
+        if (user_input < 2 && user_input > 0) {
             printf("\nvec1 = (%d, %d)", vec1.x, vec1.y);
             printf("\nvec2 = (%d, %d)", vec2.x, vec2.y);
             printf("\nResult = (%d, %d)\n", vec3.x, vec3.y);
