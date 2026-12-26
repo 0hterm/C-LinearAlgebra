@@ -51,7 +51,7 @@ int main() {
                 printf("Invalid operation!\nSelect an operation: 1. Addition \t 0: Exit\nEnter: ");
         }
 
-        if (user_input < 1 || user_input < 2) {
+        if (user_input < 2) {
             printf("\nResult = (%d, %d)\n", vec3.x, vec3.y);
         }
     } while (user_input != 0);
